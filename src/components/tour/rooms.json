@@ -1,0 +1,8 @@
+[
+  {"id":"living","name":"Estar y comedor","bounds":[0,6,0,4],"center":[3.5,1.3],"description":"Estar abierto de 24 m² con comedor, sofá y salida a la terraza."},
+  {"id":"kitchen","name":"Cocina","bounds":[6,10,0,4],"center":[7.3,1.6],"description":"Cocina de 16 m² con muebles propios y una isla central."},
+  {"id":"bedroom","name":"Dormitorio principal","bounds":[0,4,4,7],"center":[3,4.9],"description":"Dormitorio principal de 12 m², cama doble y ventana al norte."},
+  {"id":"study","name":"Segundo dormitorio","bounds":[4,7,4,7],"center":[5.5,4.8],"description":"Segundo dormitorio de 9 m² con cama individual y escritorio."},
+  {"id":"bathroom","name":"Baño","bounds":[7,10,4,7],"center":[8.5,4.9],"description":"Baño de 9 m² con ducha, lavamanos y sanitario."},
+  {"id":"terrace","name":"Terraza","bounds":[0,6,-1.5,0],"center":[3,-0.7],"description":"Terraza de 9 m². Sus límites están protegidos en el recorrido."}
+]

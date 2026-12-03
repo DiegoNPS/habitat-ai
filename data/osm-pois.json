@@ -1,0 +1,3216 @@
+{
+  "sourceUrl": "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A25%5D%3B(nwr%5B%22railway%22%3D%22station%22%5D%5B%22name%22%5D(-33.56%2C-70.69%2C-33.38%2C-70.53)%3Bnwr%5B%22shop%22%3D%22supermarket%22%5D%5B%22name%22%5D(-33.56%2C-70.69%2C-33.38%2C-70.53)%3Bnwr%5B%22amenity%22%3D%22hospital%22%5D%5B%22name%22%5D(-33.56%2C-70.69%2C-33.38%2C-70.53)%3Bnwr%5B%22leisure%22%3D%22park%22%5D%5B%22name%22%5D(-33.56%2C-70.69%2C-33.38%2C-70.53)%3B)%3Bout%20center%20180%3B",
+  "fetchedAt": "2026-12-03T17:23:57.054Z",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "query": "[out:json][timeout:25];(nwr[\"railway\"=\"station\"][\"name\"](-33.56,-70.69,-33.38,-70.53);nwr[\"shop\"=\"supermarket\"][\"name\"](-33.56,-70.69,-33.38,-70.53);nwr[\"amenity\"=\"hospital\"][\"name\"](-33.56,-70.69,-33.38,-70.53);nwr[\"leisure\"=\"park\"][\"name\"](-33.56,-70.69,-33.38,-70.53););out center 180;",
+  "elements": [
+    {
+      "type": "node",
+      "id": 141096340,
+      "lat": -33.4529746,
+      "lon": -70.6585851,
+      "tags": {
+        "name": "Toesca",
+        "network": "Metro de Santiago",
+        "operator": "Metro S.A.",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1978-03-31",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q6356262",
+        "wikipedia": "es:Toesca (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 227926453,
+      "lat": -33.4696578,
+      "lon": -70.6563736,
+      "tags": {
+        "name": "Rondizzoni",
+        "network": "Metro de Santiago",
+        "operator": "Metro S.A.",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1978-03-31",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q10656756"
+      }
+    },
+    {
+      "type": "node",
+      "id": 252527589,
+      "lat": -33.4134817,
+      "lon": -70.5826796,
+      "tags": {
+        "name": "Escuela Militar",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1980-08-31",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wikidata": "Q5249688",
+        "wikipedia": "es:Escuela Militar (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 252527592,
+      "lat": -33.4154469,
+      "lon": -70.5899906,
+      "tags": {
+        "addr:city": "Las Condes",
+        "addr:street": "Avenida Apoquindo",
+        "name": "Alcántara",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1980-08-31",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wheelchair": "no",
+        "wikidata": "Q4713400",
+        "wikipedia": "es:Alcántara (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 252527596,
+      "lat": -33.4166835,
+      "lon": -70.5960656,
+      "tags": {
+        "name": "El Golf",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1980-08-31",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wheelchair": "limited",
+        "wikidata": "Q5351318",
+        "wikipedia": "es:El Golf (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 252527597,
+      "lat": -33.4182859,
+      "lon": -70.6016481,
+      "tags": {
+        "name": "Tobalaba",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1980-08-31",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wheelchair": "yes",
+        "wikidata": "Q5243191",
+        "wikipedia": "es:Tobalaba (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 252527599,
+      "lat": -33.425483,
+      "lon": -70.6137959,
+      "tags": {
+        "name": "Pedro de Valdivia",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1980-08-31",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wheelchair": "no",
+        "wikidata": "Q7160052",
+        "wikipedia": "es:Pedro de Valdivia (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 252527600,
+      "lat": -33.4285532,
+      "lon": -70.6196465,
+      "tags": {
+        "name": "Manuel Montt",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1980-08-31",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wheelchair": "yes",
+        "wikidata": "Q6752749",
+        "wikimedia_commons": "Category:Manuel Montt station",
+        "wikipedia": "es:Manuel Montt (estación del Metro de Santiago)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 252527603,
+      "lat": -33.4397617,
+      "lon": -70.6398924,
+      "tags": {
+        "name": "Universidad Católica",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "short_name": "U. Católica",
+        "start_date": "1977-03-31",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wheelchair": "yes",
+        "wikidata": "Q5249006",
+        "wikipedia": "es:Universidad Católica (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 252527604,
+      "lat": -33.4424649,
+      "lon": -70.6447442,
+      "tags": {
+        "name": "Santa Lucía",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1977-03-31",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wheelchair": "no",
+        "wikidata": "Q3296100",
+        "wikipedia": "es:Santa Lucía (estación del Metro de Santiago)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 252528383,
+      "lat": -33.4476337,
+      "lon": -70.6668442,
+      "tags": {
+        "name": "República",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1975-09-15",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wikidata": "Q5249682",
+        "wikipedia": "es:República (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 252528387,
+      "lat": -33.4493623,
+      "lon": -70.673351,
+      "tags": {
+        "name": "Unión Latinoamericana",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "short_name": "U.L.A.",
+        "start_date": "1975-09-15",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wheelchair": "no",
+        "wikidata": "Q5249662",
+        "wikipedia": "es:Unión Latinoamericana (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 252528391,
+      "lat": -33.4508228,
+      "lon": -70.6789622,
+      "tags": {
+        "name": "Estación Central",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1975-09-15",
+        "station": "subway",
+        "subway": "yes",
+        "train": "yes",
+        "website": "https://www.metro.cl/",
+        "wikidata": "Q5244875",
+        "wikipedia": "es:Estación Central (estación del Metro de Santiago)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 252957709,
+      "lat": -33.4153061,
+      "lon": -70.5852751,
+      "tags": {
+        "addr:city": "Las Condes",
+        "addr:country": "CL",
+        "addr:housenumber": "4335",
+        "addr:street": "Avenida Apoquindo",
+        "brand": "Unimarc",
+        "brand:wikidata": "Q6156244",
+        "brand:wikipedia": "es:Unimarc",
+        "name": "Unimarc",
+        "opening_hours": "Mo-Sa 08:00-22:30, Su,PH 09:00-22:00",
+        "shop": "supermarket",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 252981526,
+      "lat": -33.4263163,
+      "lon": -70.5909808,
+      "tags": {
+        "name": "Cristóbal Colón",
+        "network": "Metro de Santiago",
+        "operator": "Metro S.A.",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2005-11-30",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q5186514"
+      }
+    },
+    {
+      "type": "node",
+      "id": 252981531,
+      "lat": -33.4317928,
+      "lon": -70.584703,
+      "tags": {
+        "name": "Francisco Bilbao",
+        "network": "Metro de Santiago",
+        "operator": "Metro S.A.",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2005-11-30",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q5483195",
+        "wikipedia": "es:Francisco Bilbao (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 252981541,
+      "lat": -33.4392047,
+      "lon": -70.5731497,
+      "tags": {
+        "name": "Príncipe de Gales",
+        "network": "Metro de Santiago",
+        "operator": "Metro S.A.",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2005-11-30",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q7253835",
+        "wikipedia": "es:Príncipe de Gales (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 252981546,
+      "lat": -33.4461845,
+      "lon": -70.5719261,
+      "tags": {
+        "name": "Simón Bolívar",
+        "network": "Metro de Santiago",
+        "operator": "Metro S.A.",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2005-11-30",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q5395486",
+        "wikipedia": "es:Simón Bolívar (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 252991803,
+      "lat": -33.4280275,
+      "lon": -70.5405509,
+      "tags": {
+        "addr:city": "Las Condes",
+        "addr:housenumber": "8750",
+        "addr:street": "Avenida Francisco Bilbao",
+        "brand": "Jumbo",
+        "brand:wikidata": "Q6310864",
+        "brand:wikipedia": "en:Jumbo (supermarket)",
+        "name": "Jumbo",
+        "shop": "supermarket",
+        "website": "http://jumbo.cl"
+      }
+    },
+    {
+      "type": "node",
+      "id": 253281389,
+      "lat": -33.4366322,
+      "lon": -70.6441329,
+      "tags": {
+        "name": "Bellas Artes",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2000-03-02",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q4883519",
+        "wikipedia": "es:Bellas Artes (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 253281419,
+      "lat": -33.4391444,
+      "lon": -70.668534,
+      "tags": {
+        "name": "Cumming",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2004-03-31",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "no",
+        "wikidata": "Q5794757",
+        "wikipedia": "es:Cumming (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 253282351,
+      "lat": -33.4528399,
+      "lon": -70.6864825,
+      "tags": {
+        "name": "Universidad de Santiago",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "old_name": "Universidad Técnica",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1975-09-15",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wikidata": "Q5249675",
+        "wikipedia": "es:Universidad de Santiago (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 253294531,
+      "lat": -33.4471204,
+      "lon": -70.6304343,
+      "tags": {
+        "name": "Santa Isabel",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1997-04-05",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q6120443",
+        "wikipedia": "es:Santa Isabel (estación del Metro de Santiago)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 253295159,
+      "lat": -33.5133028,
+      "lon": -70.6059146,
+      "tags": {
+        "name": "Mirador",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1997-04-05",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q610924"
+      }
+    },
+    {
+      "type": "node",
+      "id": 253295163,
+      "lat": -33.5079499,
+      "lon": -70.6124467,
+      "tags": {
+        "name": "Pedrero",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1997-04-05",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "limited",
+        "wikidata": "Q7159396",
+        "wikipedia": "es:Pedrero (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 253295175,
+      "lat": -33.4917907,
+      "lon": -70.6175195,
+      "tags": {
+        "description": "Estación Ruta Roja",
+        "name": "Camino Agrícola",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1997-04-05",
+        "station": "subway",
+        "subway": "yes",
+        "train": "yes",
+        "wikidata": "Q5026775"
+      }
+    },
+    {
+      "type": "node",
+      "id": 253295179,
+      "lat": -33.4863985,
+      "lon": -70.6191824,
+      "tags": {
+        "description": "Estación Ruta Verde",
+        "name": "Carlos Valdovinos",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1997-04-05",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q384837"
+      }
+    },
+    {
+      "type": "node",
+      "id": 253295184,
+      "lat": -33.4778167,
+      "lon": -70.6222636,
+      "tags": {
+        "name": "Rodrigo de Araya",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1997-04-05",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q6110846"
+      }
+    },
+    {
+      "type": "node",
+      "id": 253360557,
+      "lat": -33.4608472,
+      "lon": -70.6568466,
+      "tags": {
+        "name": "Parque O'Higgins",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1978-03-31",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q5574675"
+      }
+    },
+    {
+      "type": "node",
+      "id": 254343697,
+      "lat": -33.440368,
+      "lon": -70.6802912,
+      "tags": {
+        "name": "Quinta Normal",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2004-03-31",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q7272365"
+      }
+    },
+    {
+      "type": "node",
+      "id": 256041610,
+      "lat": -33.4431645,
+      "lon": -70.6374908,
+      "tags": {
+        "brand": "Santa Isabel",
+        "brand:wikidata": "Q7419620",
+        "brand:wikipedia": "es:Santa Isabel (supermercado)",
+        "name": "Santa Isabel",
+        "opening_hours": "Mo-Sa 08:00-21:00; Su,PH 09:00-21:00",
+        "operator": "CENCOSUD",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 256372838,
+      "lat": -33.4626181,
+      "lon": -70.5739242,
+      "tags": {
+        "name": "Los Orientales",
+        "network": "Metro de Santiago",
+        "operator": "Metro S.A.",
+        "platforms": "2",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2005-11-30",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q9024101",
+        "wikipedia": "es:Los Orientales (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 256372848,
+      "lat": -33.4695344,
+      "lon": -70.5765034,
+      "tags": {
+        "name": "Grecia",
+        "network": "Metro de Santiago",
+        "operator": "Metro S.A.",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2005-11-30",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q5885152",
+        "wikipedia": "es:Grecia (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 256373484,
+      "lat": -33.479837,
+      "lon": -70.5786662,
+      "tags": {
+        "name": "Los Presidentes",
+        "network": "Metro de Santiago",
+        "operator": "Metro S.A.",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2006-03-02",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q15242908",
+        "wikipedia": "es:Los Presidentes (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 256374109,
+      "lat": -33.4882637,
+      "lon": -70.5804178,
+      "tags": {
+        "name": "Quilín",
+        "network": "Metro de Santiago",
+        "operator": "Metro S.A.",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2006-03-02",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q7272039",
+        "wikipedia": "es:Quilín (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 256374120,
+      "lat": -33.499108,
+      "lon": -70.5865459,
+      "tags": {
+        "name": "Las Torres",
+        "network": "Metro de Santiago",
+        "operator": "Metro S.A.",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2006-03-02",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q9020552",
+        "wikipedia": "es:Las Torres (estación del Metro de Santiago)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 256374127,
+      "lat": -33.5092379,
+      "lon": -70.5900473,
+      "tags": {
+        "name": "Macul",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2006-03-02",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q11690171",
+        "wikipedia": "es:Macul (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 256377241,
+      "lat": -33.5361069,
+      "lon": -70.5926966,
+      "tags": {
+        "addr:city": "La Florida",
+        "addr:street": "Avenida Vicuña Mackenna",
+        "name": "Rojas Magallanes",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2005-11-30",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q7359919",
+        "wikipedia": "es:Rojas Magallanes (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 256377430,
+      "lat": -33.5462943,
+      "lon": -70.5881027,
+      "tags": {
+        "addr:city": "La Florida",
+        "addr:street": "Avenida Vicuña Mackenna",
+        "name": "Trinidad",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2005-11-30",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q7842489",
+        "wikipedia": "es:Trinidad (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 256999811,
+      "lat": -33.5195217,
+      "lon": -70.6000253,
+      "tags": {
+        "name": "Bellavista de La Florida",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1997-04-05",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q4883560"
+      }
+    },
+    {
+      "type": "node",
+      "id": 265684316,
+      "lat": -33.4139806,
+      "lon": -70.643597,
+      "tags": {
+        "name": "Cementerios",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2005-11-25",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q5058674"
+      }
+    },
+    {
+      "type": "node",
+      "id": 265684322,
+      "lat": -33.3909444,
+      "lon": -70.6424385,
+      "tags": {
+        "name": "Zapadores",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2006-12-21",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q9097479"
+      }
+    },
+    {
+      "type": "node",
+      "id": 267077543,
+      "lat": -33.3969616,
+      "lon": -70.6427404,
+      "tags": {
+        "name": "Dorsal",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2006-12-21",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q3037252"
+      }
+    },
+    {
+      "type": "node",
+      "id": 267078399,
+      "lat": -33.3807538,
+      "lon": -70.6463404,
+      "tags": {
+        "name": "Vespucio Norte",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2006-12-21",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q5250931",
+        "wikipedia": "es:Vespucio Norte (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 267183559,
+      "lat": -33.3850311,
+      "lon": -70.5333497,
+      "tags": {
+        "addr:city": "Las Condes",
+        "addr:street": "Estoril",
+        "brand": "Lider",
+        "brand:wikidata": "Q6711261",
+        "brand:wikipedia": "es:Líder (supermercado)",
+        "name": "Lider Express",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "shop": "supermarket",
+        "source": "Reconocimiento cartográfico de campo 2016 por KG."
+      }
+    },
+    {
+      "type": "node",
+      "id": 301699361,
+      "lat": -33.4826014,
+      "lon": -70.6493814,
+      "tags": {
+        "name": "El Llano",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1978-12-21",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q549653"
+      }
+    },
+    {
+      "type": "node",
+      "id": 301699379,
+      "lat": -33.4887157,
+      "lon": -70.6510725,
+      "tags": {
+        "name": "San Miguel",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1978-12-21",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q9073628"
+      }
+    },
+    {
+      "type": "node",
+      "id": 301699645,
+      "lat": -33.4968286,
+      "lon": -70.6530148,
+      "tags": {
+        "name": "Lo Vial",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1978-12-21",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q507052"
+      }
+    },
+    {
+      "type": "node",
+      "id": 301699773,
+      "lat": -33.5024398,
+      "lon": -70.6546333,
+      "tags": {
+        "name": "Departamental",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1978-12-21",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "no",
+        "wikidata": "Q5670414"
+      }
+    },
+    {
+      "type": "node",
+      "id": 301699834,
+      "lat": -33.5095432,
+      "lon": -70.6566453,
+      "tags": {
+        "name": "Ciudad del Niño",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1978-12-21",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "no",
+        "wikidata": "Q8346536"
+      }
+    },
+    {
+      "type": "node",
+      "id": 301699842,
+      "lat": -33.5172701,
+      "lon": -70.6588205,
+      "tags": {
+        "addr:city": "La Cisterna",
+        "addr:street": "Gran Avenida José Miguel Carrera",
+        "name": "Lo Ovalle",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1978-12-21",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "no",
+        "wikidata": "Q9023375"
+      }
+    },
+    {
+      "type": "node",
+      "id": 301699913,
+      "lat": -33.5264317,
+      "lon": -70.6614044,
+      "tags": {
+        "name": "El Parrón",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2004-12-22",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q8773261",
+        "wikipedia": "es:El Parrón (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 301703081,
+      "lat": -33.5311022,
+      "lon": -70.6055361,
+      "tags": {
+        "name": "Santa Julia",
+        "network": "Metro de Santiago",
+        "operator": "Metro S.A.",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2006-08-16",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q9074071",
+        "wikipedia": "es:Santa Julia (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 301703223,
+      "lat": -33.5411298,
+      "lon": -70.616047,
+      "tags": {
+        "name": "La Granja",
+        "network": "Metro de Santiago",
+        "operator": "Metro S.A.",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2006-08-16",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q2881407",
+        "wikipedia": "es:La Granja (estación del Metro de Santiago)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 301703484,
+      "lat": -33.5423878,
+      "lon": -70.6341267,
+      "tags": {
+        "name": "Santa Rosa",
+        "network": "Metro de Santiago",
+        "operator": "Metro S.A.",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2006-08-16",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q9074162",
+        "wikipedia": "es:Santa Rosa (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 301704116,
+      "lat": -33.5412286,
+      "lon": -70.6431272,
+      "tags": {
+        "name": "San Ramón",
+        "network": "Metro de Santiago",
+        "operator": "Metro S.A.",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2006-08-16",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q9073714",
+        "wikipedia": "es:San Ramón (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 350553062,
+      "lat": -33.4011978,
+      "lon": -70.5756572,
+      "tags": {
+        "addr:city": "Las Condes",
+        "addr:country": "CL",
+        "addr:housename": "Mall Parque Arauco",
+        "addr:housenumber": "5601",
+        "addr:street": "Avenida Presidente Kennedy",
+        "brand": "Tottus",
+        "brand:wikidata": "Q7828510",
+        "brand:wikipedia": "en:Tottus",
+        "level": "2",
+        "name": "Tottus",
+        "shop": "supermarket",
+        "source": "Reconocimiento cartográfico 2016 por KG."
+      }
+    },
+    {
+      "type": "node",
+      "id": 390998417,
+      "lat": -33.4094637,
+      "lon": -70.5697326,
+      "tags": {
+        "internet_access": "yes",
+        "name": "Manquehue",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2010-01-07",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wikidata": "Q6751521",
+        "wikipedia": "es:Manquehue (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 390998425,
+      "lat": -33.4079352,
+      "lon": -70.5558454,
+      "tags": {
+        "name": "Hernando de Magallanes",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2010-01-07",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wheelchair": "yes",
+        "wikidata": "Q5742266",
+        "wikipedia": "es:Hernando de Magallanes (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 390998430,
+      "lat": -33.4078854,
+      "lon": -70.5449939,
+      "tags": {
+        "name": "Los Dominicos",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2010-01-07",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wheelchair": "yes",
+        "wikidata": "Q9023991",
+        "wikipedia": "es:Los Dominicos (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 445000554,
+      "lat": -33.4219948,
+      "lon": -70.6105089,
+      "tags": {
+        "addr:city": "Providencia",
+        "addr:housenumber": "2178",
+        "addr:street": "Avenida Providencia",
+        "brand": "Santa Isabel",
+        "brand:wikidata": "Q7419620",
+        "brand:wikipedia": "es:Santa Isabel (supermercado)",
+        "check_date": "2024-11-30",
+        "name": "Santa Isabel",
+        "opening_hours": "Mo-Su 08:00-22:00",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "shop": "supermarket",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 470378182,
+      "lat": -33.5538213,
+      "lon": -70.5865567,
+      "tags": {
+        "addr:city": "La Florida",
+        "addr:street": "Avenida Vicuña Mackenna",
+        "name": "San José de la Estrella",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2009-11-05",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q2878193",
+        "wikipedia": "es:San José de la Estrella (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 475497992,
+      "lat": -33.4428037,
+      "lon": -70.6319594,
+      "tags": {
+        "name": "Parque Bustamante",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1997-04-05",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q7139629",
+        "wikipedia": "es:Parque Bustamante (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 477827069,
+      "lat": -33.4382499,
+      "lon": -70.6598961,
+      "tags": {
+        "name": "Santa Ana",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1987-09-15",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q4209989"
+      }
+    },
+    {
+      "type": "node",
+      "id": 482800548,
+      "lat": -33.5464992,
+      "lon": -70.6674641,
+      "tags": {
+        "addr:city": "El Bosque",
+        "addr:country": "CL",
+        "addr:housenumber": "69",
+        "addr:street": "Ernesto Riquelme",
+        "brand": "Lider",
+        "brand:wikidata": "Q6711261",
+        "brand:wikipedia": "es:Líder (supermercado)",
+        "name": "Lider",
+        "operator": "Walmart",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 484815460,
+      "lat": -33.4453371,
+      "lon": -70.6548593,
+      "tags": {
+        "name": "Los Alpes",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 520459156,
+      "lat": -33.4327195,
+      "lon": -70.6260885,
+      "tags": {
+        "name": "Salvador",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1977-03-31",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wheelchair": "yes",
+        "wikidata": "Q7406479",
+        "wikipedia": "es:Salvador (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 573732528,
+      "lat": -33.4265415,
+      "lon": -70.6335106,
+      "tags": {
+        "addr:city": "Providencia",
+        "addr:street": "Avenida Pedro Bannen",
+        "air_conditioning": "no",
+        "architect": "Luciano Kulczewski",
+        "baby_feeding": "no",
+        "building": "roof",
+        "building:levels": "1",
+        "ele": "818",
+        "funicular": "yes",
+        "internet_access": "wlan",
+        "layer": "1",
+        "light_rail": "yes",
+        "name": "Cumbre",
+        "network": "Funicular de Santiago",
+        "operator": "Turistik",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1925-04-25",
+        "station": "funicular",
+        "wheelchair": "no",
+        "wikidata": "Q6437790",
+        "wikimedia_commons": "File:J25 310 Seilbahnmaschinenhaus mit Teesalon.jpg",
+        "wikipedia": "es:Funicular de Santiago"
+      }
+    },
+    {
+      "type": "node",
+      "id": 575514909,
+      "lat": -33.4300645,
+      "lon": -70.6358689,
+      "tags": {
+        "addr:city": "Providencia",
+        "addr:street": "Alberto Mackenna",
+        "air_conditioning": "no",
+        "baby_feeding": "no",
+        "building": "yes",
+        "ele": "600",
+        "funicular": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "customers",
+        "layer": "1",
+        "light_rail": "yes",
+        "name": "Pío Nono",
+        "network": "Funicular de Santiago",
+        "operator": "Turistik",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1925-04-25",
+        "station": "light_rail",
+        "wheelchair": "yes",
+        "wikidata": "Q6437790",
+        "wikipedia": "es:Funicular de Santiago"
+      }
+    },
+    {
+      "type": "node",
+      "id": 583469161,
+      "lat": -33.3917576,
+      "lon": -70.5461228,
+      "tags": {
+        "addr:housename": "Alto Las Condes",
+        "addr:housenumber": "9001",
+        "addr:street": "Avenida Presidente Kennedy",
+        "brand": "Jumbo",
+        "brand:wikidata": "Q6310864",
+        "name": "Jumbo",
+        "shop": "supermarket",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 601268662,
+      "lat": -33.4786906,
+      "lon": -70.6647874,
+      "tags": {
+        "departures_board": "no",
+        "name": "Presidente Pedro Aguirre Cerda",
+        "network": "Metro de Santiago",
+        "operator": "Metro S.A.",
+        "phone": "Call Center: 600 600 9292. Fono Corporativo: 22937 2000.",
+        "public_transport": "station",
+        "railway": "station",
+        "short_name": "Pedro Aguirre",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wheelchair": "yes",
+        "wikidata": "Q5774327",
+        "wikipedia": "es:Presidente Pedro Aguirre Cerda (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 601280944,
+      "lat": -33.4766072,
+      "lon": -70.6421784,
+      "tags": {
+        "addr:city": "San Miguel",
+        "addr:street": "Avenida Santa Rosa",
+        "name": "Bío Bío",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wheelchair": "yes",
+        "wikidata": "Q5728779",
+        "wikipedia": "es:Bío Bío (estación del Metro de Santiago)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 601294862,
+      "lat": -33.438721,
+      "lon": -70.6073371,
+      "tags": {
+        "name": "Inés de Suárez",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wheelchair": "yes",
+        "wikidata": "Q5919742",
+        "wikipedia": "es:Inés de Suárez (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 603970791,
+      "lat": -33.4143025,
+      "lon": -70.565783,
+      "tags": {
+        "name": "Ekono",
+        "opening_hours": "Mo-Sa 08:00-22:00; PH,Su 09:00-22:00",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 612587351,
+      "lat": -33.4408914,
+      "lon": -70.6393551,
+      "tags": {
+        "brand": "Unimarc",
+        "brand:wikidata": "Q6156244",
+        "check_date": "2026-03-03",
+        "check_date:opening_hours": "2026-03-03",
+        "name": "Unimarc",
+        "opening_hours": "Mo-Sa 08:30-21:00; Su,PH 10:00-19:00",
+        "shop": "supermarket",
+        "source": "Reconocimiento cartográfico 2016 por KG"
+      }
+    },
+    {
+      "type": "node",
+      "id": 615092336,
+      "lat": -33.4673629,
+      "lon": -70.6247567,
+      "tags": {
+        "name": "Ñuble",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1997-04-05",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wikidata": "Q602955",
+        "wikipedia": "es:Ñuble (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 616745230,
+      "lat": -33.4109455,
+      "lon": -70.5667827,
+      "tags": {
+        "addr:city": "Las Condes",
+        "addr:housenumber": "329",
+        "addr:street": "Avenida Manquehue Sur",
+        "brand": "Santa Isabel",
+        "brand:wikidata": "Q7419620",
+        "brand:wikipedia": "es:Santa Isabel (supermercado)",
+        "name": "Santa Isabel",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 671601415,
+      "lat": -33.4649561,
+      "lon": -70.5980172,
+      "tags": {
+        "addr:housenumber": "1166",
+        "addr:street": "Avenida José Pedro Alessandri",
+        "brand": "Jumbo",
+        "brand:wikidata": "Q6310864",
+        "check_date": "2022-12-03",
+        "name": "Jumbo",
+        "opening_hours": "Mo-Sa 08:30-20:00; Su 10:00-20:00",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 711014511,
+      "lat": -33.4453169,
+      "lon": -70.5994299,
+      "tags": {
+        "brand": "Lider",
+        "brand:wikidata": "Q6711261",
+        "brand:wikipedia": "es:Líder (supermercado)",
+        "name": "Lider Express",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 737158484,
+      "lat": -33.4241498,
+      "lon": -70.616107,
+      "tags": {
+        "addr:city": "Providencia",
+        "addr:country": "CL",
+        "addr:full": "La Concepción 167, Providencia, Santiago, Chile",
+        "addr:housenumber": "167",
+        "addr:street": "La Concepción",
+        "name": "Granjero Productos Naturales",
+        "organic": "only",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 889745743,
+      "lat": -33.4371234,
+      "lon": -70.6475955,
+      "tags": {
+        "addr:city": "Santiago",
+        "addr:housenumber": "734",
+        "addr:street": "Monjitas",
+        "brand": "Lider",
+        "brand:wikidata": "Q6711261",
+        "name": "Lider",
+        "operator": "Lider",
+        "shop": "supermarket",
+        "source": "Reconocimiento cortográfico de campo 2016 por KG"
+      }
+    },
+    {
+      "type": "node",
+      "id": 944490419,
+      "lat": -33.4297317,
+      "lon": -70.6471183,
+      "tags": {
+        "name": "Patronato",
+        "name:ko": "파트로나토",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2004-11-08",
+        "station": "subway",
+        "subway": "yes",
+        "train": "yes",
+        "wikidata": "Q7148151",
+        "wikipedia": "es:Patronato (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 944490442,
+      "lat": -33.4227505,
+      "lon": -70.6450582,
+      "tags": {
+        "name": "Cerro Blanco",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2004-11-08",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q5064868"
+      }
+    },
+    {
+      "type": "node",
+      "id": 944490452,
+      "lat": -33.4059459,
+      "lon": -70.6431738,
+      "tags": {
+        "name": "Einstein",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2005-11-25",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q8772688"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1018360266,
+      "lat": -33.3904971,
+      "lon": -70.57093,
+      "tags": {
+        "addr:city": "Vitacura",
+        "addr:country": "CL",
+        "addr:housenumber": "6255",
+        "addr:street": "Avenida Vitacura",
+        "brand": "Santa Isabel",
+        "brand:wikidata": "Q7419620",
+        "name": "Santa Isabel",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1019372609,
+      "lat": -33.5516366,
+      "lon": -70.6021417,
+      "tags": {
+        "name": "Punto Rabié",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1019374161,
+      "lat": -33.5181629,
+      "lon": -70.5966485,
+      "tags": {
+        "addr:city": "La Florida",
+        "addr:country": "CL",
+        "addr:housename": "Mall Plaza Vespucio",
+        "addr:housenumber": "7110",
+        "addr:street": "Avenida Vicuña Mackenna Oriente",
+        "brand": "Lider",
+        "brand:wikidata": "Q6711261",
+        "brand:wikipedia": "es:Líder (supermercado)",
+        "name": "Lider",
+        "shop": "supermarket",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1019374207,
+      "lat": -33.519794,
+      "lon": -70.5954147,
+      "tags": {
+        "addr:housenumber": "7310",
+        "addr:street": "Avenida Américo Vespucio",
+        "brand": "Tottus",
+        "brand:wikidata": "Q7828510",
+        "name": "Tottus",
+        "shop": "supermarket",
+        "source": "Reconocimiento cartográfico 2016 por KG.",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1064723013,
+      "lat": -33.4184171,
+      "lon": -70.5516298,
+      "tags": {
+        "addr:city": "Las Condes",
+        "brand": "Lider",
+        "brand:wikidata": "Q6711261",
+        "brand:wikipedia": "es:Líder (supermercado)",
+        "name": "Lider",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1100625673,
+      "lat": -33.4408251,
+      "lon": -70.5427099,
+      "tags": {
+        "addr:city": "La Reina",
+        "addr:housenumber": "1301",
+        "addr:street": "Avenida Carlos Ossandón",
+        "brand": "Santa Isabel",
+        "brand:wikidata": "Q7419620",
+        "brand:wikipedia": "es:Santa Isabel (supermercado)",
+        "name": "Santa Isabel",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1114558044,
+      "lat": -33.4234585,
+      "lon": -70.5388252,
+      "tags": {
+        "addr:city": "Las Condes",
+        "addr:housenumber": "1621",
+        "addr:street": "Avenida Padre Hurtado Sur",
+        "brand": "Santa Isabel",
+        "brand:wikidata": "Q7419620",
+        "brand:wikipedia": "es:Santa Isabel (supermercado)",
+        "check_date": "2026-03-06",
+        "name": "Santa Isabel",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1116111213,
+      "lat": -33.4190891,
+      "lon": -70.5723671,
+      "tags": {
+        "addr:city": "Las Condes",
+        "addr:housenumber": "5069",
+        "addr:street": "Avenida Cristóbal Colón",
+        "amenity": "cafe",
+        "name": "Manolo",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1157168087,
+      "lat": -33.4372174,
+      "lon": -70.6334109,
+      "tags": {
+        "name": "Baquedano",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1977-03-31",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wheelchair": "yes",
+        "wikidata": "Q2883718",
+        "wikipedia": "es:Baquedano (estación del Metro de Santiago)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1157169748,
+      "lat": -33.4398747,
+      "lon": -70.6519719,
+      "tags": {
+        "addr:housenumber": "1033",
+        "addr:street": "Huérfanos",
+        "name": "O2 deportes",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1235315676,
+      "lat": -33.4460156,
+      "lon": -70.6362522,
+      "tags": {
+        "addr:city": "Santiago",
+        "addr:housenumber": "279",
+        "addr:street": "Avenida Portugal",
+        "name": "Don Salva",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1237824799,
+      "lat": -33.4877046,
+      "lon": -70.5494292,
+      "tags": {
+        "addr:city": "Peñalolen",
+        "addr:street": "Avenida Consistorial",
+        "brand": "Lider",
+        "brand:wikidata": "Q6711261",
+        "brand:wikipedia": "es:Líder (supermercado)",
+        "name": "Lider Express",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1242281555,
+      "lat": -33.5073879,
+      "lon": -70.6298387,
+      "tags": {
+        "addr:housenumber": "356",
+        "addr:street": "Avenida Departamental",
+        "leisure": "park",
+        "name": "Plazoleta Victor Domingo Silva"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1345751011,
+      "lat": -33.5598504,
+      "lon": -70.5512557,
+      "tags": {
+        "addr:housenumber": "6303",
+        "addr:street": "Avenida Diego Portales",
+        "brand": "Lider",
+        "brand:wikidata": "Q6711261",
+        "name": "Lider",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1363217828,
+      "lat": -33.4531944,
+      "lon": -70.613519,
+      "tags": {
+        "name": "Monseñor Eyzaguirre",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "platforms": "2",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2019-01-22",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wheelchair": "yes",
+        "wikidata": "Q6022112",
+        "wikipedia": "es:Monseñor Eyzaguirre (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1722083139,
+      "lat": -33.4448365,
+      "lon": -70.6566663,
+      "tags": {
+        "addr:housenumber": "1449",
+        "addr:street": "Avenida Libertador Bernardo O'Higgins",
+        "branch": "Downtown",
+        "brand": "Santa Isabel",
+        "brand:wikidata": "Q7419620",
+        "name": "Santa Isabel",
+        "shop": "supermarket",
+        "source": "http://www.santaisabel.cl/category/regiones/metropolitana/santiago/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1779926218,
+      "lat": -33.4180565,
+      "lon": -70.6072834,
+      "tags": {
+        "addr:housenumber": "2461",
+        "addr:street": "Avenida Andrés Bello",
+        "brand": "Jumbo",
+        "brand:wikidata": "Q6310864",
+        "check_date": "2024-11-04",
+        "level": "0",
+        "name": "Jumbo",
+        "shop": "supermarket",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1894898784,
+      "lat": -33.4549078,
+      "lon": -70.5981422,
+      "tags": {
+        "name": "Chile España",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "old_name": "Plaza Armenia",
+        "opening_date": "2019-01-22",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "platforms": "2",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wikidata": "Q2841226",
+        "wikipedia": "es:Chile España (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1894900066,
+      "lat": -33.4546697,
+      "lon": -70.5814833,
+      "tags": {
+        "name": "Villa Frei",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "platforms": "2",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2019-01-22",
+        "station": "subway",
+        "subway": "yes",
+        "train": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wikidata": "Q5805018",
+        "wikipedia": "es:Villa Frei (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2026340014,
+      "lat": -33.5007631,
+      "lon": -70.6683298,
+      "tags": {
+        "addr:city": "Pedro Aguirre Cerda",
+        "addr:housenumber": "5531",
+        "addr:street": "Avenida José Joaquín Prieto Vial",
+        "brand": "Santa Isabel",
+        "brand:wikidata": "Q7419620",
+        "brand:wikipedia": "es:Santa Isabel (supermercado)",
+        "name": "Santa Isabel",
+        "opening_hours": "Mo-Sa 08:00-22:00; Su,PH 09:00-22:00",
+        "operator": "Cencosud",
+        "phone": "600 400 2000",
+        "shop": "supermarket",
+        "source": "http://www.santaisabel.cl/locales/",
+        "website": "https://www.santaisabel.cl/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2186763396,
+      "lat": -33.4401256,
+      "lon": -70.65732,
+      "tags": {
+        "brand": "Santa Isabel",
+        "brand:wikidata": "Q7419620",
+        "brand:wikipedia": "es:Santa Isabel (supermercado)",
+        "name": "Santa Isabel",
+        "shop": "supermarket",
+        "website": "https://www.santaisabel.cl/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2232185889,
+      "lat": -33.5096462,
+      "lon": -70.6075552,
+      "tags": {
+        "addr:city": "La Florida",
+        "addr:housename": "Mall Florida Center",
+        "addr:housenumber": "6100",
+        "addr:street": "Avenida Vicuña Mackenna Oriente",
+        "brand": "Jumbo",
+        "brand:wikidata": "Q6310864",
+        "check_date": "2024-09-27",
+        "name": "Jumbo",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2307244234,
+      "lat": -33.4461853,
+      "lon": -70.6604458,
+      "tags": {
+        "name": "Los Héroes",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "Linea 1;Linea 2",
+        "start_date": "1975-09-15",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wikidata": "Q6682858",
+        "wikipedia": "es:Los Héroes (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2390120636,
+      "lat": -33.5576679,
+      "lon": -70.6233585,
+      "tags": {
+        "brand": "Santa Isabel",
+        "brand:wikidata": "Q7419620",
+        "name": "Santa Isabel",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2401634378,
+      "lat": -33.4196105,
+      "lon": -70.6631295,
+      "tags": {
+        "addr:housenumber": "957",
+        "addr:street": "Avenida Fermín Vivaceta",
+        "brand": "Santa Isabel",
+        "brand:wikidata": "Q7419620",
+        "name": "Santa Isabel",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2437230277,
+      "lat": -33.4059733,
+      "lon": -70.5986368,
+      "tags": {
+        "addr:city": "Vitacura",
+        "addr:housenumber": "3316",
+        "addr:street": "Avenida Vitacura",
+        "name": "Los Alpes",
+        "shop": "supermarket",
+        "source": "Reconocimiento cartográfico de campo 2016 por KG"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2528090148,
+      "lat": -33.5388461,
+      "lon": -70.6633132,
+      "tags": {
+        "addr:housenumber": "33",
+        "addr:street": "Avenida Américo Vespucio",
+        "brand": "Santa Isabel",
+        "brand:wikidata": "Q7419620",
+        "name": "Santa Isabel",
+        "operator": "Cencosud",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2546265929,
+      "lat": -33.4389001,
+      "lon": -70.6483719,
+      "tags": {
+        "brand": "Lider",
+        "brand:wikidata": "Q6711261",
+        "brand:wikipedia": "es:Líder (supermercado)",
+        "name": "Lider Express",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2592756526,
+      "lat": -33.433708,
+      "lon": -70.649842,
+      "tags": {
+        "addr:city": "Santiago",
+        "brand": "Santa Isabel",
+        "brand:wikidata": "Q7419620",
+        "brand:wikipedia": "es:Santa Isabel (supermercado)",
+        "name": "Santa Isabel",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2868691570,
+      "lat": -33.4361265,
+      "lon": -70.6520296,
+      "tags": {
+        "brand": "Lider",
+        "brand:wikidata": "Q6711261",
+        "name": "Lider Express",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2887451142,
+      "lat": -33.4405369,
+      "lon": -70.6340177,
+      "tags": {
+        "name": "Felipe - Almacén",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2970887049,
+      "lat": -33.4388305,
+      "lon": -70.6539661,
+      "tags": {
+        "brand": "Unimarc",
+        "brand:wikidata": "Q6156244",
+        "brand:wikipedia": "es:Unimarc",
+        "name": "Unimarc",
+        "shop": "supermarket",
+        "website": "https://www.unimarc.cl/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3053548850,
+      "lat": -33.4527555,
+      "lon": -70.5694845,
+      "tags": {
+        "addr:city": "La Reina",
+        "addr:housename": "Mall Plaza Egaña",
+        "addr:housenumber": "5862",
+        "addr:street": "Avenida Larraín",
+        "brand": "Tottus",
+        "brand:wikidata": "Q7828510",
+        "brand:wikipedia": "en:Tottus",
+        "level": "0",
+        "name": "Tottus",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3068695379,
+      "lat": -33.4473615,
+      "lon": -70.6532587,
+      "tags": {
+        "addr:city": "Santiago",
+        "addr:housenumber": "141",
+        "addr:street": "Avenida Presidente Bulnes",
+        "check_date": "2024-09-20",
+        "name": "Los Alpes",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3086202908,
+      "lat": -33.5022183,
+      "lon": -70.6002902,
+      "tags": {
+        "addr:city": "Macul",
+        "addr:housenumber": "5308",
+        "addr:street": "Froilán Roa",
+        "brand": "Lider",
+        "brand:wikidata": "Q6711261",
+        "brand:wikipedia": "es:Líder (supermercado)",
+        "name": "Lider Express",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3391796062,
+      "lat": -33.4448711,
+      "lon": -70.6548709,
+      "tags": {
+        "name": "La Moneda",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1975-09-15",
+        "station": "subway",
+        "subway": "yes",
+        "train": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wikidata": "Q5238837",
+        "wikipedia": "es:La Moneda (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3455702537,
+      "lat": -33.4632391,
+      "lon": -70.619936,
+      "tags": {
+        "brand": "Unimarc",
+        "brand:wikidata": "Q6156244",
+        "name": "Unimarc",
+        "opening_hours": "09:00-22:00",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3670590083,
+      "lat": -33.4784048,
+      "lon": -70.6809001,
+      "tags": {
+        "name": "Lo Valledor",
+        "network": "Metro de Santiago",
+        "operator": "Metro S.A.",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wikidata": "Q5977973",
+        "wikipedia": "es:Lo Valledor (estación del Metro de Santiago)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3721001495,
+      "lat": -33.4519902,
+      "lon": -70.5403664,
+      "tags": {
+        "addr:housenumber": "8751",
+        "addr:street": "Avenida Alcalde Fernando Castillo Velasco",
+        "brand": "Santa Isabel",
+        "brand:wikidata": "Q7419620",
+        "name": "Santa Isabel",
+        "opening_hours": "Mo-Sa 08:30-22:00; Su,PH 09:00-22:00",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3932022758,
+      "lat": -33.4623809,
+      "lon": -70.6062176,
+      "tags": {
+        "addr:city": "Ñuñoa",
+        "addr:street": "Avenida Pedro de Valdivia",
+        "air_conditioning": "yes",
+        "baby_feeding": "no",
+        "check_date": "2023-10-17",
+        "name": "Estadio Nacional",
+        "network": "Metro de Santiago",
+        "operator": "Metro S.A.",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2017-11-02",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wheelchair": "yes",
+        "wikidata": "Q5848265",
+        "wikimedia_commons": "File:Línea 6 Metro Santiago - Estadio Nacional 02.jpg",
+        "wikipedia": "es:Estadio Nacional (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3937088972,
+      "lat": -33.5079526,
+      "lon": -70.6741577,
+      "tags": {
+        "name": "Almacen el Lucho",
+        "operator": "El Lucho",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4317064591,
+      "lat": -33.4839723,
+      "lon": -70.6126477,
+      "tags": {
+        "addr:housenumber": "3123",
+        "addr:street": "Avenida Marathon Oriente",
+        "name": "Super 10",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4317064697,
+      "lat": -33.3869111,
+      "lon": -70.6644453,
+      "tags": {
+        "addr:housenumber": "1320",
+        "addr:street": "Avenida Los Zapadores",
+        "brand": "Unimarc",
+        "brand:wikidata": "Q6156244",
+        "name": "Unimarc",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4317102790,
+      "lat": -33.4438942,
+      "lon": -70.6567675,
+      "tags": {
+        "addr:street": "San Martín",
+        "brand": "Lider",
+        "brand:wikidata": "Q6711261",
+        "name": "Lider Express",
+        "opening_hours": "Mo-Sa 08:30-22:00; Su 08:30-21:00",
+        "shop": "supermarket",
+        "website": "https://www.lider.cl/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4317105491,
+      "lat": -33.503758,
+      "lon": -70.6270752,
+      "tags": {
+        "addr:housenumber": "5155",
+        "addr:street": "Avenida Las Industrias",
+        "name": "Ekono",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4317109489,
+      "lat": -33.4339837,
+      "lon": -70.649981,
+      "tags": {
+        "addr:street": "21 de Mayo",
+        "name": "Super 10",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4317109591,
+      "lat": -33.4354554,
+      "lon": -70.6762719,
+      "tags": {
+        "addr:street": "San Pablo",
+        "brand": "Ekono",
+        "brand:wikidata": "Q2842729",
+        "brand:wikipedia": "es:Ekono",
+        "name": "Ekono",
+        "shop": "supermarket",
+        "source": "Reconocimiento cortográfico de campo 2016 por KG"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4317109790,
+      "lat": -33.3899657,
+      "lon": -70.6205659,
+      "tags": {
+        "addr:city": "Huechuraba",
+        "addr:housenumber": "4722",
+        "addr:street": "Avenida del Parque",
+        "brand": "Tottus",
+        "brand:wikidata": "Q7828510",
+        "brand:wikipedia": "en:Tottus",
+        "name": "Tottus Express",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4347800569,
+      "lat": -33.45356,
+      "lon": -70.6608711,
+      "tags": {
+        "name": "OK market",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4350362391,
+      "lat": -33.4526539,
+      "lon": -70.6826325,
+      "tags": {
+        "addr:city": "Estación Central",
+        "addr:housenumber": "3470",
+        "addr:street": "Avenida Libertador Bernardo O'Higgins",
+        "brand": "Tottus",
+        "brand:wikidata": "Q7828510",
+        "brand:wikipedia": "en:Tottus",
+        "name": "Tottus",
+        "operator": "Tottus",
+        "shop": "supermarket",
+        "source": "Reconocimiento cartográfico de campo 2016 por KG.",
+        "website": "https://www.tottus.cl/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4375393989,
+      "lat": -33.3990005,
+      "lon": -70.586186,
+      "tags": {
+        "addr:city": "Vitacura",
+        "addr:country": "CL",
+        "addr:housenumber": "4607",
+        "addr:street": "Avenida Vitacura",
+        "brand": "Unimarc",
+        "brand:wikidata": "Q6156244",
+        "brand:wikipedia": "es:Unimarc",
+        "name": "Unimarc",
+        "name:es": "Unimarc",
+        "shop": "supermarket",
+        "source": "Reconocimiento cartográfico 2016 por KG."
+      }
+    },
+    {
+      "type": "node",
+      "id": 4385068089,
+      "lat": -33.4495012,
+      "lon": -70.6211608,
+      "tags": {
+        "addr:city": "Ñuñoa",
+        "addr:housenumber": "1822",
+        "addr:street": "Avenida Salvador",
+        "brand": "Lider",
+        "brand:wikidata": "Q6711261",
+        "brand:wikipedia": "es:Líder (supermercado)",
+        "name": "Lider Express",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4423986892,
+      "lat": -33.4219797,
+      "lon": -70.6443244,
+      "tags": {
+        "addr:city": "Recoleta",
+        "addr:housenumber": "909",
+        "addr:street": "Avenida Recoleta",
+        "brand": "Lider",
+        "brand:wikidata": "Q6711261",
+        "name": "Lider Express",
+        "shop": "supermarket",
+        "source": "Reconocimiento cortográfico de campo 2016 por KG"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4425395707,
+      "lat": -33.4228187,
+      "lon": -70.6085252,
+      "tags": {
+        "addr:city": "Providencia",
+        "addr:street": "Avenida Nueva Providencia",
+        "brand": "Lider",
+        "brand:wikidata": "Q6711261",
+        "brand:wikipedia": "es:Líder (supermercado)",
+        "name": "Lider Express",
+        "shop": "supermarket",
+        "source": "Reconocimiento cartográfico de campo 2016 por KG."
+      }
+    },
+    {
+      "type": "node",
+      "id": 4444772236,
+      "lat": -33.4542477,
+      "lon": -70.6060274,
+      "tags": {
+        "addr:city": "Ñuñoa",
+        "addr:street": "Avenida Irarrázaval",
+        "brand": "Lider",
+        "brand:wikidata": "Q6711261",
+        "name": "Lider Express",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4444970069,
+      "lat": -33.4668714,
+      "lon": -70.6268493,
+      "tags": {
+        "addr:street": "Avenida Vicuña Mackenna",
+        "name": "Supermarket Al Toque",
+        "shop": "supermarket",
+        "source": "Reconocimiento cortográfico de campo 2016 por KG"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4453878939,
+      "lat": -33.4451572,
+      "lon": -70.6584304,
+      "tags": {
+        "addr:street": "Tucapel Jiménez",
+        "brand": "Farmacias Ahumada",
+        "name": "Supermercado Los Zuluagas",
+        "shop": "supermarket",
+        "source": "Reconocimiento cortográfico de campo 2016 por KG"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4454128736,
+      "lat": -33.4831766,
+      "lon": -70.6875943,
+      "tags": {
+        "name": "La Oferta",
+        "shop": "supermarket",
+        "source": "Reconocimiento cartográfico de campo 2016 por KG"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4454128737,
+      "lat": -33.4835132,
+      "lon": -70.6877208,
+      "tags": {
+        "addr:street": "Avenida General Velásquez",
+        "name": "Comercial Siad Taleb",
+        "shop": "supermarket",
+        "source": "Reconocimiento cartográfico de campo 2016 por KG"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4455805402,
+      "lat": -33.4695335,
+      "lon": -70.6715481,
+      "tags": {
+        "addr:housenumber": "1702",
+        "addr:street": "Bascuñán Guerrero",
+        "name": "El Dragón",
+        "shop": "supermarket",
+        "source": "Reconocimiento cartográfico de campo 2016 por KG."
+      }
+    },
+    {
+      "type": "node",
+      "id": 4462579994,
+      "lat": -33.4551763,
+      "lon": -70.6760371,
+      "tags": {
+        "name": "Supermercado Chino",
+        "shop": "supermarket",
+        "source": "Reconocimiento cartográfico de campo 2016 por KG."
+      }
+    },
+    {
+      "type": "node",
+      "id": 4474186488,
+      "lat": -33.4535202,
+      "lon": -70.6499932,
+      "tags": {
+        "addr:city": "Santiago",
+        "addr:housenumber": "624",
+        "addr:street": "San Diego",
+        "name": "Ahorra Food Depot",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4507330506,
+      "lat": -33.53504,
+      "lon": -70.5555143,
+      "tags": {
+        "addr:housenumber": "3638",
+        "addr:street": "Rojas Magallanes",
+        "brand": "Unimarc",
+        "brand:wikidata": "Q6156244",
+        "name": "Unimarc",
+        "shop": "supermarket",
+        "source": "Reconocimiento cartográfico 2016 por KG."
+      }
+    },
+    {
+      "type": "node",
+      "id": 4519756994,
+      "lat": -33.4766603,
+      "lon": -70.6494774,
+      "tags": {
+        "name": "Franklin",
+        "network": "Metro de Santiago",
+        "operator": "Metro S.A.",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1978-03-31",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wikidata": "Q5492141",
+        "wikipedia": "es:Franklin (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4530314390,
+      "lat": -33.4473791,
+      "lon": -70.6513276,
+      "tags": {
+        "addr:street": "Tarapacá",
+        "name": "Nature Market",
+        "name:en": "Nature Market",
+        "name:es": "Nature Market",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4530413430,
+      "lat": -33.5465722,
+      "lon": -70.6667515,
+      "tags": {
+        "addr:city": "El Bosque",
+        "addr:street": "Avenida Padre Hurtado",
+        "baby_feeding": "no",
+        "check_date": "2024-11-27",
+        "internet_access": "no",
+        "level": "-2",
+        "name": "El Bosque",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "opening_date": "2023-11-20",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "source": "https://www.metro.cl/el-viaje/estaciones/?estacion=EB",
+        "start_date": "2023-11-27",
+        "station": "subway",
+        "subway": "yes",
+        "train": "yes",
+        "website": "https://www.metro.cl/el-viaje/estaciones/?estacion=EB",
+        "wheelchair": "yes",
+        "wikidata": "Q16592265",
+        "wikimedia_commons": "File:Estación El Bosque - andenes.jpg",
+        "wikipedia": "es:El Bosque (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4550281347,
+      "lat": -33.4513929,
+      "lon": -70.6505616,
+      "tags": {
+        "name": "Parque Almagro",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "platforms": "2",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2019-01-22",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wheelchair": "no",
+        "wikidata": "Q9055773",
+        "wikipedia": "es:Parque Almagro (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4593692288,
+      "lat": -33.4993359,
+      "lon": -70.6158257,
+      "tags": {
+        "name": "San Joaquín",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1997-04-05",
+        "station": "subway",
+        "subway": "yes",
+        "train": "yes",
+        "wikidata": "Q7414420"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4593880289,
+      "lat": -33.4927335,
+      "lon": -70.6818026,
+      "tags": {
+        "name": "Pedro Aguirre Cerda",
+        "network": "Alameda - Nos",
+        "operator": "EFE Central",
+        "public_transport": "station",
+        "railway": "station",
+        "short_name": "P.A.C.",
+        "train": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q5844111"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4743727827,
+      "lat": -33.4136582,
+      "lon": -70.5583116,
+      "tags": {
+        "addr:city": "Las Condes",
+        "addr:country": "CL",
+        "addr:street": "Avenida Presidente Sebastián Piñera Echenique",
+        "name": "Juanita",
+        "name:es": "Juanita",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4746169733,
+      "lat": -33.4772072,
+      "lon": -70.6806482,
+      "tags": {
+        "name": "Lo Valledor",
+        "network": "Alameda - Nos",
+        "operator": "EFE Central",
+        "public_transport": "station",
+        "railway": "station",
+        "train": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q15919048",
+        "wikipedia": "es:Lo Valledor (estación de Metrotren)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4753977083,
+      "lat": -33.5145269,
+      "lon": -70.6858822,
+      "tags": {
+        "name": "Lo Espejo",
+        "network": "Alameda - Nos",
+        "operator": "EFE Central",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "EP",
+        "train": "yes",
+        "wheelchair": "limited",
+        "wikidata": "Q5843392"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4757181460,
+      "lat": -33.452344,
+      "lon": -70.6790609,
+      "tags": {
+        "alt_name": "Estación Central de Santiago",
+        "name": "Alameda",
+        "network": "Metrotren",
+        "operator": "EFE Central",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "AM",
+        "railway:station_category": "1",
+        "train": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q28163126",
+        "wikipedia": "es:Estación Central de Santiago"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4828895822,
+      "lat": -33.4317137,
+      "lon": -70.6442518,
+      "tags": {
+        "name": "AriMarket",
+        "old_name": "Assi Market",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4981497876,
+      "lat": -33.4291662,
+      "lon": -70.644935,
+      "tags": {
+        "addr:city": "Recoleta",
+        "addr:country": "CL",
+        "addr:housenumber": "440 - 446 Local 35",
+        "addr:street": "Eusebio Lillo",
+        "name": "Lotte Mart",
+        "name:ko": "롯데마트",
+        "operator": "Seung Hwan Kim",
+        "phone": "+56227350888",
+        "shop": "supermarket",
+        "website": "https://www.lottemart.cl/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4981497887,
+      "lat": -33.4317217,
+      "lon": -70.6441558,
+      "tags": {
+        "addr:city": "Recoleta",
+        "addr:country": "CL",
+        "addr:housenumber": "310",
+        "addr:street": "Antonia López de Bello",
+        "name": "China House Market",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4998764368,
+      "lat": -33.5352463,
+      "lon": -70.5722365,
+      "tags": {
+        "addr:city": "La Florida",
+        "addr:housenumber": "1856",
+        "addr:street": "Rojas Magallanes",
+        "name": "Mayorista 10",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5132060021,
+      "lat": -33.4234113,
+      "lon": -70.6369891,
+      "tags": {
+        "addr:city": "Recoleta",
+        "addr:street": "Avenida Santos Dumont",
+        "leisure": "park",
+        "name": "Acceso Santos Dumont ParqueMet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5227884071,
+      "lat": -33.422019,
+      "lon": -70.6085607,
+      "tags": {
+        "addr:city": "Providencia",
+        "addr:street": "Avenida Nueva Providencia",
+        "check_date": "2024-02-05",
+        "name": "Los Leones",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "1980-08-31",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wheelchair": "yes",
+        "wikidata": "Q5397450",
+        "wikipedia": "es:Los Leones (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5262149422,
+      "lat": -33.4204771,
+      "lon": -70.6073417,
+      "tags": {
+        "name": "Chinese Mark",
+        "name:en": "Chinese Mark (Oriental supermarket)",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5355616002,
+      "lat": -33.4033947,
+      "lon": -70.6192035,
+      "tags": {
+        "addr:city": "Recoleta",
+        "leisure": "park",
+        "name": "Plaza Las Palmeras",
+        "operator": "Parquemet",
+        "operator:type": "public"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5359511621,
+      "lat": -33.41581,
+      "lon": -70.540047,
+      "tags": {
+        "addr:city": "Las Condes",
+        "addr:housename": "Mall Plaza Los Domínicos",
+        "addr:housenumber": "875",
+        "addr:street": "Avenida Padre Hurtado Sur",
+        "brand": "Tottus",
+        "brand:wikidata": "Q7828510",
+        "brand:wikipedia": "en:Tottus",
+        "name": "Tottus",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5473287258,
+      "lat": -33.4054857,
+      "lon": -70.6434785,
+      "tags": {
+        "addr:city": "Recoleta",
+        "addr:housenumber": "2302",
+        "addr:street": "Avenida Recoleta",
+        "brand": "Lider",
+        "brand:wikidata": "Q6711261",
+        "name": "Lider Express",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5512677233,
+      "lat": -33.413811,
+      "lon": -70.5841013,
+      "tags": {
+        "addr:city": "Las Condes",
+        "brand": "Lider",
+        "brand:wikidata": "Q6711261",
+        "name": "Lider Express",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5548856525,
+      "lat": -33.4516965,
+      "lon": -70.680086,
+      "tags": {
+        "brand": "Santa Isabel",
+        "brand:wikidata": "Q7419620",
+        "brand:wikipedia": "es:Santa Isabel (supermercado)",
+        "name": "Santa Isabel",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5564321725,
+      "lat": -33.5373498,
+      "lon": -70.6643328,
+      "tags": {
+        "addr:city": "La Cisterna",
+        "name": "La Cisterna",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2004-12-22",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q5250941",
+        "wikipedia": "es:La Cisterna (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5654466921,
+      "lat": -33.4981851,
+      "lon": -70.6371156,
+      "tags": {
+        "addr:street": "Cabildo",
+        "name": "Los No Hay Ná",
+        "name:en": "There's Nothing Store",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5656357822,
+      "lat": -33.4379635,
+      "lon": -70.6444027,
+      "tags": {
+        "brand": "Lider",
+        "brand:wikidata": "Q6711261",
+        "name": "Lider Express",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5689198257,
+      "lat": -33.4380707,
+      "lon": -70.6161517,
+      "tags": {
+        "addr:city": "Providencia",
+        "addr:housenumber": "1097",
+        "addr:street": "Avenida Manuel Montt",
+        "brand": "Unimarc",
+        "brand:wikidata": "Q6156244",
+        "brand:wikipedia": "es:Unimarc",
+        "name": "Unimarc",
+        "note": "Ubicado en nivel -1 del edificio",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6056127068,
+      "lat": -33.4295774,
+      "lon": -70.6016185,
+      "tags": {
+        "addr:city": "Providencia",
+        "addr:housenumber": "1130",
+        "addr:street": "Llewellyn Jones",
+        "name": "Grocery Store",
+        "opening_hours": "Mo-Sa 09:00-20:30; Su 10:00-19:00",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6145478888,
+      "lat": -33.4338378,
+      "lon": -70.6495226,
+      "tags": {
+        "brand": "Santa Isabel",
+        "brand:wikidata": "Q7419620",
+        "brand:wikipedia": "es:Santa Isabel (supermercado)",
+        "name": "Santa Isabel",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6228531275,
+      "lat": -33.4582698,
+      "lon": -70.6430769,
+      "tags": {
+        "name": "Matta",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "platforms": "2",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2019-01-22",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wikidata": "Q6006442",
+        "wikipedia": "es:Matta (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6228531279,
+      "lat": -33.4176739,
+      "lon": -70.6564558,
+      "tags": {
+        "name": "Hospitales",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "platforms": "2",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2019-01-22",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wikidata": "Q5903204",
+        "wikipedia": "es:Hospitales (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6228531280,
+      "lat": -33.4067715,
+      "lon": -70.6609686,
+      "tags": {
+        "name": "Plaza Chacabuco",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "platforms": "2",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2019-01-22",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wikidata": "Q6079474",
+        "wikipedia": "es:Plaza Chacabuco (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6228531283,
+      "lat": -33.3978904,
+      "lon": -70.6695999,
+      "tags": {
+        "name": "Conchalí",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "platforms": "2",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2019-01-22",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wikidata": "Q5780988",
+        "wikipedia": "es:Conchalí (estación)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6228531486,
+      "lat": -33.3853813,
+      "lon": -70.6796401,
+      "tags": {
+        "name": "Vivaceta",
+        "network": "Metro de Santiago",
+        "network:wikidata": "Q913314",
+        "operator": "Metro S.A.",
+        "operator:wikidata": "Q6011991",
+        "platforms": "2",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2019-01-22",
+        "station": "subway",
+        "subway": "yes",
+        "website": "http://www.metrosantiago.cl",
+        "wheelchair": "yes",
+        "wikidata": "Q6164154",
+        "wikipedia": "es:Vivaceta (estación)"
+      }
+    }
+  ]
+}

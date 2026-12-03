@@ -1,0 +1,9 @@
+# Entorno cartográfico
+
+Snapshot consultado el 3 de diciembre de 2026 mediante una consulta GET acotada a Overpass, bbox Santiago `(-33.56,-70.69,-33.38,-70.53)`, máximo 180 elementos. Se obtuvo JSON válido desde `https://overpass-api.de/api/interpreter`; el espejo Kumi no devolvió JSON válido. El catálogo utiliza 174 puntos: 86 entradas de estaciones Metro, 85 supermercados y 3 parques. Este corte no garantiza cobertura completa ni contiene hospitales; no se infiere ausencia de servicios.
+
+`data/osm-pois.json` conserva consulta, URL original, timestamp, licencia y elementos recibidos. `data/pois.json` contiene puntos normalizados con ID OSM, nombre, coordenadas, URL individual, fecha y licencia **ODbL 1.0**. Atribución: **© OpenStreetMap contributors**, [licencia y condiciones](https://www.openstreetmap.org/copyright). Las coordenadas de vías/relaciones utilizan el centro entregado por Overpass. Pueden existir múltiples entradas cartográficas para una estación; no equivalen a estaciones únicas.
+
+`provenance: verified` significa que existe una fuente OSM recuperada y trazable; **no** significa inspección en terreno, vigencia garantizada, precisión topográfica ni asociación comercial. La interfaz debe mostrar “Fuente OSM”. Los departamentos y sus coordenadas siguen siendo ficticios. `metroDistanceM` calcula Haversine desde cada ubicación ficticia al punto Metro más cercano de este snapshot; no representa acceso, recorrido peatonal ni tiempo de viaje.
+
+Reproducción opcional: `node scripts/fetch-pois.mjs`. Por defecto consulta el espejo Kumi; `OVERPASS_ENDPOINT=https://overpass-api.de/api/interpreter` selecciona el endpoint utilizado para este snapshot. El script valida la respuesta antes de reemplazar archivos y limita la petición a 45 segundos. La aplicación usa el snapshot local y no necesita Overpass en tiempo de ejecución. Actualizarlo exige revisar nuevamente etiquetas, cobertura y datos antes de publicar.
