@@ -1,0 +1,19 @@
+{
+  "contract": "PROJECT_PLAN.md: catálogo sobrio, fotos referenciales, filtros explícitos, navegación 3D real y controles adaptados a 1440x1000, 390x844 y 320x812; fuentes y límites visibles.",
+  "targetViewports": ["1440x1000", "390x844", "320x812"],
+  "accessibility": {"status":"pass","evidence":"Playwright sobre la URL pública verificó enlace de salto con foco, etiquetas de filtros, diálogo modal cerrado con Escape y plano alternativo sin WebGL. Se inspeccionaron capturas de escritorio y móvil y controles de desplazamiento. Analíticas tienen tablas alternativas. Comprobación acotada, no certificación WCAG ni ensayo con lector de pantalla."},
+  "responsive": {"status":"pass","evidence":"Los tres viewports pasaron sin desbordamiento horizontal y con fotografías cargadas. Catálogo y recorrido móvil inspeccionados. El portafolio de cinco proyectos pasó también la comprobación de no superposición de estrellas en esos tres anchos."},
+  "contentStates": {
+    "loading":{"status":"pass","evidence":"interface.spec: respuesta de búsqueda retenida; botón Interpretando deshabilitado y captura state-loading.png; posteriormente se libera la respuesta."},
+    "empty":{"status":"pass","evidence":"buyer/interface: combinación sin resultados muestra explicación y restablecimiento; captura state-empty.png."},
+    "error":{"status":"pass","evidence":"interface: HTTP503 de búsqueda muestra aviso y mantiene filtros manuales utilizables; UF0 muestra error. tour: ausencia forzada de WebGL conserva plano interactivo."},
+    "partial":{"status":"pass","evidence":"interface: categoría Colegios sin registros del snapshot muestra que ausencia de datos no implica ausencia de lugares; no crea puntos ficticios."},
+    "success":{"status":"pass","evidence":"14/14 E2E pasan contra https://habitat-ai-diegonps.vercel.app: favoritos, comparación, simulación, solicitudes persistentes, mapa y GLB con movimiento real de cámara."},
+    "permission":{"status":"pass","evidence":"interface: página de acceso declara Auth remoto pendiente y POST favoritos sin backend devuelve503. Pruebas API/RLS locales verifican rechazo de acceso administrativo. El rol UI conectado y Auth/Storage HTTP remotos siguen sin verificar por cuota gratuita; no se afirma cobertura de esos servicios."}
+  },
+  "renderedEvidence": [
+    {"viewport":"1440x1000","artifact":"catalog-1440x1000.png","observation":"Catálogo público: jerarquía, filtros y tres columnas, sin desbordamiento."},
+    {"viewport":"390x844","artifact":"catalog-390x844.png","observation":"Catálogo público móvil con menú y búsqueda en una columna, sin desbordamiento."},
+    {"viewport":"320x812","artifact":"catalog-320x812.png","observation":"Ancho mínimo: título, controles y fotografías se ajustan sin scroll horizontal."}
+  ]
+}
