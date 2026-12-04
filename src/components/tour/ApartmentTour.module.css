@@ -1,2 +1,356 @@
-.tour{--forest:#25483a;--ink:#293b31;background:#faf8f2;color:var(--ink);border:1px solid #dddcd1;border-radius:20px;overflow:hidden;width:100%;font-family:inherit}.heading{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:28px 30px}.eyebrow{font-size:10px;letter-spacing:.16em;font-weight:700;color:#6d7669}.heading h3{font-family:Georgia,serif;font-size:clamp(26px,3vw,36px);font-weight:400;margin:8px 0}.heading p{font-size:12px;color:#697165;margin:0;line-height:1.7}.tabs{display:flex;padding:4px;background:#eaece3;border-radius:10px;flex-shrink:0}.tour button{font:inherit;cursor:pointer;min-height:44px;min-width:44px}.tabs button{border:0;background:transparent;padding:10px 15px;border-radius:7px;color:var(--forest);font-size:12px}.tabs button[aria-pressed=true]{background:#fffdf7;box-shadow:0 2px 6px #213b2920}.tabs button:disabled{cursor:default;opacity:.4}.tour button:focus-visible,.planRoom:focus-visible,.canvas canvas:focus-visible{outline:3px solid #b96240;outline-offset:3px}.body{display:grid;grid-template-columns:minmax(0,1fr) 250px;border-top:1px solid #dfdfd2}.viewport{position:relative;min-width:0;height:490px;background:#eae5db}.canvas{position:relative;width:100%;height:100%;touch-action:none}.canvas[hidden]{display:none}.canvas canvas{display:block}.sidebar{padding:24px;background:#f2f1e9;border-left:1px solid #dfdfd2}.rooms{display:grid;margin:14px 0 20px;gap:3px}.rooms button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:8px;text-align:left;border:0;border-radius:7px;padding:11px;background:transparent;color:var(--ink);font-size:12px}.rooms button[aria-pressed=true]{background:var(--forest);color:#fffdf4}.rooms small{font-size:10px;white-space:nowrap;opacity:.8}.detail strong{font-size:13px}.detail p{font-size:12px;line-height:1.65;color:#687164;margin:7px 0 15px}.miniPlan{max-width:180px;margin:auto}.plan{width:100%;height:auto;display:block}.planRoom{cursor:pointer}.planRoom:hover rect,.planRoom:focus-visible rect{fill:#b9cfb5}.largePlan{height:100%;padding:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;box-sizing:border-box}.largePlan .plan{max-height:390px;max-width:570px}.largePlan p{font-size:12px;text-align:center;color:#66715f}.roomBadge{position:absolute;top:20px;left:20px;background:#fffdf3e8;padding:10px 15px;border-radius:30px;font-size:12px;pointer-events:none;box-shadow:0 3px 20px #283a3120}.walk{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);display:flex;gap:6px;padding:6px;background:#fffdf3db;border-radius:12px;touch-action:none}.walk button{background:#fffdf5;border:1px solid #d9ddce;border-radius:7px;color:var(--forest);font-size:20px;user-select:none;touch-action:none}.walk button:active{background:#d5e1cf}.hotspot{border-radius:50%;border:1px solid #ffffffab;background:#25483add;color:#fff;font-size:22px;box-shadow:0 2px 8px #1d2d2630}.footer{display:flex;align-items:center;gap:16px;padding:14px 25px;border-top:1px solid #dddcd1}.footer p{font-size:11px;color:#6c7569;line-height:1.6;margin:0;flex:1}.footer output{font-size:10px;font-variant-numeric:tabular-nums;color:#788171;white-space:nowrap}.footer button,.loading button{border:1px solid #b7c2ad;background:#fffdf7;border-radius:7px;padding:8px 12px;font-size:12px;color:var(--forest)}.loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:15px;background:#eeeadee8;font-size:14px;z-index:2}.compact .viewport{height:400px}.compact .heading{padding:20px}.compact .sidebar{padding:18px}.compact .miniPlan{display:none}@media(max-width:760px){.heading{padding:22px;align-items:flex-start;flex-direction:column;gap:16px}.tabs{width:100%;box-sizing:border-box}.tabs button{flex:1}.body{grid-template-columns:1fr}.viewport,.compact .viewport{height:370px}.sidebar{padding:20px;border-left:0;border-top:1px solid #dddcd1}.rooms{grid-template-columns:1fr 1fr;gap:6px;margin:12px 0}.rooms button{padding:10px;font-size:11px;background:#e9ecdf}.detail p{margin-bottom:0}.miniPlan{display:none}.footer{padding:14px 20px;flex-wrap:wrap;gap:8px}.footer p{flex-basis:100%}.largePlan{padding:12px}.largePlan .plan{max-height:290px}.roomBadge{top:12px;left:12px}.tour{border-radius:14px}}@media(prefers-reduced-motion:reduce){.tour *{scroll-behavior:auto!important}}
-.miniPlan{display:none}.tour .hotspot{width:44px;height:44px;padding:0;background:#25483ae8;color:#fff;font-size:22px;line-height:1;display:grid;place-items:center}
+.tour {
+  --forest: #25483a;
+  --ink: #293b31;
+  background: #faf8f2;
+  color: var(--ink);
+  border: 1px solid #dddcd1;
+  border-radius: 20px;
+  overflow: hidden;
+  width: 100%;
+  font-family: inherit;
+}
+.heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 28px 30px;
+}
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  font-weight: 700;
+  color: #6d7669;
+}
+.heading h3 {
+  font-family: Georgia, serif;
+  font-size: clamp(26px, 3vw, 36px);
+  font-weight: 400;
+  margin: 8px 0;
+}
+.heading p {
+  font-size: 12px;
+  color: #697165;
+  margin: 0;
+  line-height: 1.7;
+}
+.tabs {
+  display: flex;
+  padding: 4px;
+  background: #eaece3;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+.tour button {
+  font: inherit;
+  cursor: pointer;
+  min-height: 44px;
+  min-width: 44px;
+}
+.tabs button {
+  border: 0;
+  background: transparent;
+  padding: 10px 15px;
+  border-radius: 7px;
+  color: var(--forest);
+  font-size: 12px;
+}
+.tabs button[aria-pressed="true"] {
+  background: #fffdf7;
+  box-shadow: 0 2px 6px #213b2920;
+}
+.tabs button:disabled {
+  cursor: default;
+  opacity: 0.4;
+}
+.tour button:focus-visible,
+.planRoom:focus-visible,
+.canvas canvas:focus-visible {
+  outline: 3px solid #b96240;
+  outline-offset: 3px;
+}
+.body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 250px;
+  border-top: 1px solid #dfdfd2;
+}
+.viewport {
+  position: relative;
+  min-width: 0;
+  height: 490px;
+  background: #eae5db;
+}
+.canvas {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+.canvas[hidden] {
+  display: none;
+}
+.canvas canvas {
+  display: block;
+}
+.sidebar {
+  padding: 24px;
+  background: #f2f1e9;
+  border-left: 1px solid #dfdfd2;
+}
+.rooms {
+  display: grid;
+  margin: 14px 0 20px;
+  gap: 3px;
+}
+.rooms button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  text-align: left;
+  border: 0;
+  border-radius: 7px;
+  padding: 11px;
+  background: transparent;
+  color: var(--ink);
+  font-size: 12px;
+}
+.rooms button[aria-pressed="true"] {
+  background: var(--forest);
+  color: #fffdf4;
+}
+.rooms small {
+  font-size: 10px;
+  white-space: nowrap;
+  opacity: 0.8;
+}
+.detail strong {
+  font-size: 13px;
+}
+.detail p {
+  font-size: 12px;
+  line-height: 1.65;
+  color: #687164;
+  margin: 7px 0 15px;
+}
+.miniPlan {
+  max-width: 180px;
+  margin: auto;
+}
+.plan {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.planRoom {
+  cursor: pointer;
+}
+.planRoom:hover rect,
+.planRoom:focus-visible rect {
+  fill: #b9cfb5;
+}
+.largePlan {
+  height: 100%;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+.largePlan .plan {
+  max-height: 390px;
+  max-width: 570px;
+}
+.largePlan p {
+  font-size: 12px;
+  text-align: center;
+  color: #66715f;
+}
+.roomBadge {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: #fffdf3e8;
+  padding: 10px 15px;
+  border-radius: 30px;
+  font-size: 12px;
+  pointer-events: none;
+  box-shadow: 0 3px 20px #283a3120;
+}
+.walk {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 6px;
+  padding: 6px;
+  background: #fffdf3db;
+  border-radius: 12px;
+  touch-action: none;
+}
+.walk button {
+  background: #fffdf5;
+  border: 1px solid #d9ddce;
+  border-radius: 7px;
+  color: var(--forest);
+  font-size: 20px;
+  user-select: none;
+  touch-action: none;
+}
+.walk button:active {
+  background: #d5e1cf;
+}
+.hotspot {
+  border-radius: 50%;
+  border: 1px solid #ffffffab;
+  background: #25483add;
+  color: #fff;
+  font-size: 22px;
+  box-shadow: 0 2px 8px #1d2d2630;
+}
+.footer {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 25px;
+  border-top: 1px solid #dddcd1;
+}
+.footer p {
+  font-size: 11px;
+  color: #6c7569;
+  line-height: 1.6;
+  margin: 0;
+  flex: 1;
+}
+.footer output {
+  font-size: 10px;
+  font-variant-numeric: tabular-nums;
+  color: #788171;
+  white-space: nowrap;
+}
+.footer button,
+.loading button {
+  border: 1px solid #b7c2ad;
+  background: #fffdf7;
+  border-radius: 7px;
+  padding: 8px 12px;
+  font-size: 12px;
+  color: var(--forest);
+}
+.loading {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 15px;
+  background: #eeeadee8;
+  font-size: 14px;
+  z-index: 2;
+}
+.compact .viewport {
+  height: 400px;
+}
+.compact .heading {
+  padding: 20px;
+}
+.compact .sidebar {
+  padding: 18px;
+}
+.compact .miniPlan {
+  display: none;
+}
+@media (max-width: 760px) {
+  .heading {
+    padding: 22px;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .tabs {
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .tabs button {
+    flex: 1;
+  }
+  .body {
+    grid-template-columns: 1fr;
+  }
+  .viewport,
+  .compact .viewport {
+    height: 370px;
+  }
+  .sidebar {
+    padding: 20px;
+    border-left: 0;
+    border-top: 1px solid #dddcd1;
+  }
+  .rooms {
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    margin: 12px 0;
+  }
+  .rooms button {
+    padding: 10px;
+    font-size: 11px;
+    background: #e9ecdf;
+  }
+  .detail p {
+    margin-bottom: 0;
+  }
+  .miniPlan {
+    display: none;
+  }
+  .footer {
+    padding: 14px 20px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .footer p {
+    flex-basis: 100%;
+  }
+  .largePlan {
+    padding: 12px;
+  }
+  .largePlan .plan {
+    max-height: 290px;
+  }
+  .roomBadge {
+    top: 12px;
+    left: 12px;
+  }
+  .tour {
+    border-radius: 14px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tour * {
+    scroll-behavior: auto !important;
+  }
+}
+.miniPlan {
+  display: none;
+}
+.tour .hotspot {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  background: #25483ae8;
+  color: #fff;
+  font-size: 22px;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+}
+.walk,
+.roomBadge {
+  z-index: 20;
+}
+.loading {
+  z-index: 30;
+}

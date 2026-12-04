@@ -1,2 +1,4 @@
-import {Inquiries} from '@/components/inquiries';
-export default function Page(){return <Inquiries/>}
+import { Inquiries } from "@/components/inquiries";
+export default function Page() {
+  return <Inquiries />;
+}

@@ -3,8 +3,11 @@
 let windowStarted = 0;
 let used = 0;
 export function takeModelBudget(now = Date.now()) {
- if (now - windowStarted >= 60_000) { windowStarted = now; used = 0; }
- if (used >= 10) return false;
- used += 1;
- return true;
+  if (now - windowStarted >= 60_000) {
+    windowStarted = now;
+    used = 0;
+  }
+  if (used >= 10) return false;
+  used += 1;
+  return true;
 }

@@ -14,3 +14,7 @@ Licencia verificada el 3 de diciembre de 2026: https://unsplash.com/license . Pe
 Modelo GLB: geometría original generada para Habitat AI; no es un escaneo ni representa una vivienda real. Plano y escenas comparten definición de espacios. Su código y origen se documentan en el generador.
 
 MapLibre es el motor; el mapa base utiliza tiles OpenStreetMap con atribución visible y sin descarga masiva, precarga ni modo offline. https://operations.osmfoundation.org/policies/tiles/ . Los departamentos están localizados de manera aproximada para la demostración.
+# MapLibre worker
+
+El worker servido desde `/vendor/maplibre/` se copia de maplibre-gl 6.20.0 durante `postinstall`, conservando su licencia BSD de tres cláusulas en ese directorio. No se descarga desde un CDN externo. Se regenera al instalar la dependencia fijada; no es código original de Habitat.
+

@@ -4,6 +4,8 @@ Una aplicación PropTech de portafolio para explorar departamentos ficticios de 
 
 El catálogo contiene **21 departamentos sintéticos en siete comunas**. Fotografías referenciales, ubicaciones ficticias y UF ilustrativa se identifican en la interfaz. El proyecto es independiente y no está afiliado a una inmobiliaria ni representa ofertas comerciales.
 
+[Explorar la demo pública](https://habitat-ai-diegonps.vercel.app) · [Caso de estudio](docs/CASE_STUDY.md) · [Decisiones de arquitectura y ER](docs/DECISIONS.md)
+
 ## Ejecutar
 
 Requiere Node.js 22 o superior; CI utiliza Node 24.
@@ -14,6 +16,8 @@ npm run dev
 ```
 
 Abrir [localhost:4190](http://localhost:4190). La demo funciona sin credenciales. Para una compilación de producción, ejecutar `npm run build` y `npm start`.
+
+`postinstall` copia el worker oficial de MapLibre desde la dependencia fijada al directorio público, con su licencia BSD. No descarga recursos ni usa claves. En entornos Windows que bloqueen sockets entre procesos de Turbopack, usar `npm run dev -- --webpack` y `npm run build -- --webpack`.
 
 ## Recorrido
 
