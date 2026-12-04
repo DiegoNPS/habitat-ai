@@ -43,15 +43,17 @@ for (const [width, height] of [
   });
 test("simulator is editable and sandbox status persists", async ({ page }) => {
   await page.goto("/propiedades/providencia-luz-1");
-  const mortgage = page.getByTestId("monthly-mortgage");
+  const mortgage = page
+    .getByTestId("monthly-mortgage")
+    .filter({ visible: true });
   await expect(mortgage).toBeVisible();
-  await page.locator("input[name=annualRatePercent]").fill("0");
-  await page.locator("input[name=downPaymentPercent]").fill("100");
+  await page.locator("input[name=annualRatePercent]:visible").fill("0");
+  await page.locator("input[name=downPaymentPercent]:visible").fill("100");
   await expect(mortgage).toHaveText("$0");
-  await page.locator("input[name=ufValue]").fill("0");
+  await page.locator("input[name=ufValue]:visible").fill("0");
   await expect(page.locator(".inline-error[role=alert]")).toBeVisible();
   await page.goto("/admin");
-  await page.getByLabel("Precio en UF").fill("4444");
+  await page.getByLabel("Precio en UF").filter({ visible: true }).fill("4444");
   await page
     .getByRole("button", { name: "Guardar cambios", exact: true })
     .click();
@@ -71,12 +73,18 @@ test("search failure is recoverable and partial POIs are explicit", async ({
       body: JSON.stringify({ error: "Servicio temporalmente no disponible" }),
     }),
   );
-  await page.getByLabel("Describe el departamento que buscas").fill("Ñuñoa");
+  await page
+    .getByLabel("Describe el departamento que buscas")
+    .filter({ visible: true })
+    .fill("Ñuñoa");
   await page.getByRole("button", { name: "Encontrar mi espacio" }).click();
   await expect(page.locator(".inline-error[role=alert]")).toContainText(
     "temporalmente",
   );
-  await page.getByLabel("Filtrar por comuna").selectOption("Ñuñoa");
+  await page
+    .getByLabel("Filtrar por comuna")
+    .filter({ visible: true })
+    .selectOption("Ñuñoa");
   await expect(page.locator(".property-card")).toHaveCount(3);
   await page.goto("/propiedades/providencia-luz-1");
   await page.getByRole("button", { name: "Colegios", exact: true }).click();
@@ -86,8 +94,14 @@ test("search failure is recoverable and partial POIs are explicit", async ({
 test("real map markers and popup", async ({ page }) => {
   await page.goto("/");
   await expect(page.locator("main[data-ready=true]")).toBeVisible();
-  await page.getByLabel("Filtrar por comuna").selectOption("Providencia");
-  await page.getByLabel("Precio máximo en UF").selectOption("4500");
+  await page
+    .getByLabel("Filtrar por comuna")
+    .filter({ visible: true })
+    .selectOption("Providencia");
+  await page
+    .getByLabel("Precio máximo en UF")
+    .filter({ visible: true })
+    .selectOption("4500");
   await page
     .getByRole("button", { name: "Vista de mapa", exact: true })
     .click();
@@ -126,6 +140,7 @@ test("loading, empty and disconnected access states are explicit", async ({
   });
   await page
     .getByLabel("Describe el departamento que buscas")
+    .filter({ visible: true })
     .fill("Hasta 1 UF");
   await page.getByRole("button", { name: "Encontrar mi espacio" }).click();
   await expect(
